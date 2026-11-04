@@ -31,36 +31,122 @@
             </p>
             <p>
                <label for="last">Last Name</label>
-               <input type="text" name="last" id="last" placeholder="Enter your last name">
+               <input type="text" name="last" id="last" placeholder="Enter your last name" required>
             </p>
             <p>
-               <label for="notes">Notes</label>
-               <textarea name="notes" id="notes" rows="5" cols="50"></textarea>
+               <label for="email">Email</label>
+               <input type="email" name="email" id="email" placeholder="name@domain.com" required>
             </p>
+            <p>
+               <label for="phone">Phone</label>
+               <input type="tel" name="phone" id="phone" placeholder="315-555-1234" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Format: 315-555-1234">
+            </p>
+            <p>
+               <label for="tracker">Order tracking password (8-12 characters):</label>
+               <input type="password" name="tracker" id="tracker" size="12" maxlength="12" required minlength="8" required>
+            </p>
+
+      <fieldset>
+         <legend>Processor (pick one)</legend>
+         <div>
+            <input type="radio" name="cpu" id="i5" value="i5" checked>
+            <label for="i5">Intel i5</label>
+         </div>
+         <div>
+            <input type="radio" name="cpu" id="i7" value="i7">
+            <label for="i7">Intel i7</label>
+         </div>
+         <div>
+            <input type="radio" name="cpu" id="atom" value="atom">
+            <label for="atom">Intel Atom</label>
+         </div>
+         <div>
+            <input type="radio" name="cpu" id="ryzen5" value="ryzen5">
+            <label for="ryzen5">AMD Ryzen 5</label>
+         </div>
+         <div>
+            <input type="radio" name="cpu" id="ryzen7" value="ryzen7">
+            <label for="ryzen7">AMD Ryzen 7</label>
+         </div>
       </fieldset>
 
-         <fieldset>
-            <legend>Software and Ports</legend>
-            <p>
-               <label for="os">Operating System</label>
-               <select name="os" id="os">
-                  <option value="win11">Windows 11</option>
-                  <option value="ubuntu">Linux (Ubuntu)</option>
-                  <option value="none">No OS</option>
-               </select>
-            </p>
-            <p>
-               <label for="ports">Ports needed (Hold ctrl/command to pick more than one)</label>
-               <br>
-               <select name="ports" id="ports" size="4" multiple>
-                  <option value="usbc">USB-C</option>
-                  <option value="hdmi">HDMI</option>
-                  <option value="displayport">Display Port</option>
-                  <option value="ethernet">Ethernet</option>
-                  <option value="thunderbolt">Thunderbolt</option>
-               </select>
-            </p>
-         </fieldset>
+      <fieldset>
+         <legend>Software and Ports</legend>
+         <p>
+            <label for="os">Operating System</label>
+            <select name="os" id="os">
+               <option value="win11">Windows 11</option>
+               <option value="ubuntu">Linux (Ubuntu)</option>
+               <option value="none">No OS</option>
+            </select>
+         </p>
+         <p>
+            <label for="ports">Ports needed (Hold ctrl/command to pick more than one)</label>
+            <br>
+            <select name="ports" id="ports" size="4" multiple>
+               <option value="usbc">USB-C</option>
+               <option value="hdmi">HDMI</option>
+               <option value="displayport">Display Port</option>
+               <option value="ethernet">Ethernet</option>
+               <option value="thunderbolt">Thunderbolt</option>
+            </select>
+         </p>
+      </fieldset>
+      <fieldset>
+         <legend>Extras</legend>
+         <div>
+            <input type="checkbox" name="wifi" id="wifi" checked>
+            <label for="wifi">WiFi Card</label>
+         </div>
+         <div>
+            <input type="checkbox" name="rgb" id="rgb">
+            <label for="rgb">RGB Lighting</label>
+         </div>
+         <div>
+            <input type="checkbox" name="extraSsd" id="extraSsd">
+            <label for="extraSsd">Second SSD</label>
+         </div>
+      </fieldset>
+      <fieldset>
+         <legend>Build Details</legend>
+         <p>
+            <label for="budget">Budget ($500-$3000)</label>
+            <input type="number" name="budget" id="budget" min="500" max="3000" step="50">
+         </p>
+         <p>
+            <label for="rgbLevel">RGB brightness (0-100):</label>
+            <input type="range" name="rgbLevel" id="rgbLevel" min="0" max="100" step="10" value="50">
+         </p>
+         <p>
+            <label for="caseColor">Case Color</label>
+            <input type="color" name="caseColor" id="caseColor">
+         </p>
+         <p>
+            <label for="neededBy">Needed By</label>
+            <input type="date" name="neededBy" id="neededBy" min="2026-11-10" max="2027-06-30">
+         </p>
+         <p>
+            <label for="game">Main game or app you will be running:</label>
+            <input list="games" name="game" id="game">
+            <datalist id="games">
+               <option value="Minecraft">
+               <option value="Fortnite">
+               <option value="Rocket League">
+               <option value="Valorant">
+               <option value="Visual Studio Code">
+            </datalist>
+         </p>
+         <p>
+            <label for="portfolio">Your GitHub Pages site:</label>
+            <input type="url" name="portfolio" id="portfolio" placeholder="https://example.com">
+         </p>
+
+         <p>
+            <label for="notes">Additional Notes</label>
+            <br>
+            <textarea name="notes" id="notes" rows="5" cols="50"></textarea>
+         </p>
+
       <input type="submit" value="Submit">
    </form>
   <!-- ==========================================================
