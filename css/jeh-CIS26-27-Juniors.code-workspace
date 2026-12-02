@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../../../../jeh-CIS26-27-Juniors"
+		},
+		{
+			"path": "../../../christmas-starter-kit"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501,
+		"liveServer.settings.multiRootWorkspaceName": "frostbiteCocoaBar"
+	}
+}

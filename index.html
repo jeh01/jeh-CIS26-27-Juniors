@@ -1,69 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>Basic HTML Elements</title>
-    </head>
-    <body>
-        <h1>Basic HTML Elements</h1>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frostbite Cocoa Bar</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Frostbite Cocoa Bar</h1>
+    <p class="tagline">Warm drinks for cold North Country nights</p>
+  </header>
 
-        <section>
-            <a href="hughes_aboutme.html">About Me</a>
-            <a href="spchar.html">HTML Special Characters</a><br>
-            <a href="tables.html">HTML Tables</a>
-            <a href="containers.html">HTML Containers</a><br>
-            <a href="career.html">Cybersecurity Analyst Career</a>
-            <a href="forms.html">Forms</a>
-            <a href="cybersecurity.html">Cybersecurity Basics</a>
-            <a href="/gameNight/gamenight.html">CIS Game Night</a>
-            <h2>HTML Paragraphs</h2>
-            <p>This is a paragraph element. I can write a paragraph in HTML</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum nam consequuntur quam fugiat rerum similique animi, officiis nostrum a consequatur corporis cupiditate aliquam iusto ipsam maxime officia veritatis, tempora reiciendis?</p>
-        </section>
-        <section>
-            <h2>HTML Headings</h2>
-            <h1>H1 Element</h1>
-            <h2>H2 Element</h2>
-            <h3>H3 Element</h3>
-            <h4>H4 Element</h4>
-            <h5>H5 Element</h5>
-            <h6>H6 Element</h6>
-        </section>
+  <nav class="site-nav">
+    <a href="#menu">Menu</a>
+    <a href="#specials">Specials</a>
+    <a href="#visit">Visit</a>
+  </nav>
 
-        <section class="whitespace">
-            <h2>Whitespace</h2>
-            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quasi soluta nostrum,            praesentium quidem numquam vero ipsum tempora asperiores esse deserunt nihil                      ratione molestiae doloribus, ex rerum a           
-                natus porro veritatis.</p>
-            
-            
-            <p>Lorem ipsum dolor,<br> sit amet consectetur adipisicing elit. Et cupiditate distinctio aliquam, quasi <br> consequatur enim? Aspernatur provident ratione voluptatum sint voluptate dolorem voluptatem. Odio nobis asperiores beatae placeat fuga <br> tempore?</p>
-        </section>
-        <section class="text-formatting">
-            <p><em>Emphasized text</em> - The &lt;em&gt; element shows <em>Semantic   </em> emphasis.</p>
+  <main class="page">
+    <section id="menu">
+      <h2>Menu</h2>
 
-        <p><i>Italics Text</i> - This italicizes the text without adding semantic emphasis</p>
-        </section>
-        <section class="anchor-tags">
-            <h2>Anchor tags</h2>
-            <p>Anchor elements house the hyperlinks, which specify where other information is located and what action the web browser should perform when a user clicks the hyperlink</p> 
-            <p>The &lt;a&gt; by itself is useless without the href attribute. Href is short for hyperlink-reference. If a hyperlink takes you away from your website you should always open it in a new tab</p>
+      <article class="menu-item">
+        <img src="img/classic.svg" alt="Mug of classic hot cocoa" class="menu-photo">
+        <h3>Classic Cocoa <span class="badge">Best seller</span></h3>
+        <p class="price">$3.50</p>
+        <p>Rich chocolate with steamed milk and a dusting of cocoa.</p>
+      </article>
 
-            <a href="https://www.canton.edu/cyber">SUNY Canton Cybersecurity</a>
-            <a href="index.html">home </a>
+      <article class="menu-item">
+        <img src="img/peppermint.svg" alt="Mug of peppermint cocoa" class="menu-photo">
+        <h3>Peppermint Twist <span class="badge">Seasonal</span></h3>
+        <p class="price">$4.25</p>
+        <p>Dark cocoa with crushed candy cane and whipped cream.</p>
+      </article>
 
-            <h3>Absolute and Relative URLs</h3>
-            <p><strong>URL:</strong> Universal Resource Locator - otherwise known as a web address.</p>
-            <p><strong>Absolute URLs:</strong> This is a complete URL including the transfer protocol.
-            Example:<br>
-            https://resources.zybooks.com/WebProgramming/mediumCatv1.jpg</p>
-            <p><strong>Relative URLs:</strong> Specifies a relative path to the web resource with no scheme or host name (protocol or domain). They refer to resources based on the current web address you are in.</p>
-            <h3>Section Links</h3>
-            <p>A URL can point to a section, or FRAGMENT, of a document by adding a hash tag and a fragment identifier at the end of the URL</p>
-            <p>Example:<br>
-            https://en.wikipedia.org/wiki/Computer_science#history</p>
-            <p>The section listed after the # refers to an ID attribute. EX: <br>
-            &lt;section id="history"&gt;</p>
-        </section>
+      <article class="menu-item">
+        <img src="img/maple.svg" alt="Mug of maple cocoa" class="menu-photo">
+        <h3>Adirondack Maple <span class="badge">Local</span></h3>
+        <p class="price">$4.50</p>
+        <p>Milk chocolate sweetened with New York maple syrup.</p>
+      </article>
 
-    </body>
-    
+      <article class="menu-item">
+        <img src="img/marshmallow.svg" alt="Mug of cocoa piled with marshmallows" class="menu-photo">
+        <h3>Snowdrift</h3>
+        <p class="price">$4.75</p>
+        <p>Classic cocoa buried under a drift of toasted marshmallows.</p>
+      </article>
+    </section>
+
+    <section id="specials">
+      <h2>Weekly Specials</h2>
+      <table>
+        <tr>
+          <th>Day</th>
+          <th>Special</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Monday</td>
+          <td>Two-for-one Classic Cocoa</td>
+          <td>$3.50</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td>Free extra marshmallows</td>
+          <td>$0.00</td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td>Cocoa and a cookie</td>
+          <td>$5.00</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="visit">
+      <h2>Visit Us</h2>
+      <p class="callout">Open 3 p.m. to 9 p.m. every day the snow is falling, and most days it is not.</p>
+      <p class="coupon">Show this page at the counter for 50 cents off any drink.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Frostbite Cocoa Bar (a fictional shop for practice)</p>
+  </footer>
+</body>
 </html>
