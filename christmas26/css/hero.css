@@ -17,7 +17,7 @@ img {
     text-align: center;
     color:  beige;
     background-color:black;
-    background-image: linear-gradient(rgba(150, 0, 0, 0.35), rgba(0, 80, 0, 0.55)), url('../images/hero.jpg');
+    background-image: linear-gradient(rgba(150, 0, 0, 0.35), rgba(0, 80, 0, 0.55)), url('../img/header.jpg');
     background-size: cover;
     background-position: center;
 }
