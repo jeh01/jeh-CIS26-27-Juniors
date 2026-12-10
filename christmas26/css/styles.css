@@ -48,9 +48,14 @@ header {
     background-size: cover;
     background-position: center;
     border: 15px double black;
+
+}
+.hero:active {
+    scale: 1.1;
+    transition: scale 0.5s;
 }
 .cardgrid {
-    color: var(--color-light);
+    color: lightgray;
     display: grid;
     justify-content: space-around;
     grid-template-columns: 1fr 1fr 1fr;
@@ -58,13 +63,23 @@ header {
     padding: 10px;
 }
 .card {
-    display: flex;
-    justify-content: center;
+     display: grid;
+    grid-template-rows: auto 1fr auto;
     background-color: var(--color-accent-2);
     padding: 10px;
     border-radius: 10px;
     max-width: 500px;
-    max-height: auto;
+    height: auto;
+}
+.card:hover {
+    background-color: var(--color-highlight);
+    transform: translateY(-5px);
+    transition: transform 0.3s;
+}
+.card img {
+    max-width: 50%;
+    height: auto;
+    border-radius: 15px;
 }
 nav {
     background-color: var(--color-accent-2);
@@ -91,11 +106,21 @@ nav a:hover {
     background-color: var(--color-accent-2);
 }
 .site-footer {
-    text-color: white;
-    background-color: var(--color-dark);
+    color: white;
+    background-color: var(--color-accent-2);
     padding: 10px;
     text-align: center;
-    color: var(--color-light);
+}
+.site-footer a {
+    color: var(--color-accent);
+    text-decoration: none;
+    display: block;
+    flex-wrap: wrap;
+    background-color: var(--color-dark);
+}
+.site-footer a:hover {
+    color: goldenrod;
+    text-decoration: underline;
 }
 .graphics-strip {
     display: flex;
@@ -109,4 +134,25 @@ nav a:hover {
     color: var(--color-accent-2);
     text-align: center;
     margin-bottom: 10px;
+}
+.card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+.button {
+    color: var(--color-accent);
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 20px;
+    background-color: var(--color-dark);
+    border-radius: 5px;
+    display: flex;
+    margin-top: auto;
+    align-self:flex-start;
+}
+.button:hover {
+    color: var(--color-light);
+    text-decoration: underline;
 }
