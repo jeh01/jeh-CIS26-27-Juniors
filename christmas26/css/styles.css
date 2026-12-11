@@ -82,10 +82,14 @@ header {
     border-radius: 15px;
 }
 nav {
-    background-color: var(--color-accent-2);
+    background-color: brown;
     padding: 10px;
     text-align: center;
     margin-bottom: 25px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: #6d6e6a;
 }
 nav a {
     display: flex;
@@ -155,4 +159,12 @@ nav a:hover {
 .button:hover {
     color: var(--color-light);
     text-decoration: underline;
+}
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background: var(--color-dark);
+    border-radius: 5px;
+    list-style-type: none;
 }
