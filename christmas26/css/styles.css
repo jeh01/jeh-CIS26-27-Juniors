@@ -189,7 +189,19 @@ nav a:hover {
     align-items: center;
     text-align: center;
     margin-top: 50px;
+    text-decoration: none;
+    color: aliceblue;
 }
+.back-link:hover {
+    text-decoration: underline;
+}
+.item-photo {
+    display: inline-block;
+    border: 10px double var(--color-dark);
+    margin: 25px;
+    
+}
+
 
 
 
